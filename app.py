@@ -51,7 +51,7 @@ def calculator():
             elif op == "mul":
                 res = num1 * num2
             elif op == "sqr":
-                res = num1 ^ num2
+                res = num1 * num1
             elif op == "div":
                 if num2 == 0:
                     return HTML_TEMPLATE.replace("{{ result }}", "Σφάλμα: Διαίρεση με το 0!")

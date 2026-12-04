@@ -25,6 +25,7 @@ HTML_TEMPLATE = """
             <option value="sub">Αφαίρεση (-)</option>
             <option value="mul">Πολλαπλασιασμός (*)</option>
             <option value="div">Διαίρεση (/)</option>
+            <option value="sqr">Τετράγωνο (/)</option>
         </select><br>
         <input type="number" step="any" name="num2" placeholder="Δεύτερος αριθμός" required><br>
         <button type="submit">Υπολογισμός</button>
@@ -49,6 +50,8 @@ def calculator():
                 res = num1 - num2
             elif op == "mul":
                 res = num1 * num2
+            elif op == "sqr":
+                res = num1 ^ num2
             elif op == "div":
                 if num2 == 0:
                     return HTML_TEMPLATE.replace("{{ result }}", "Σφάλμα: Διαίρεση με το 0!")

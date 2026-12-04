@@ -25,7 +25,7 @@ HTML_TEMPLATE = """
             <option value="sub">Αφαίρεση (-)</option>
             <option value="mul">Πολλαπλασιασμός (*)</option>
             <option value="div">Διαίρεση (/)</option>
-            <option value="sqr">Τετράγωνο (/)</option>
+            <option value="sqr">Τετράγωνο (^2)</option>
         </select><br>
         <input type="number" step="any" name="num2" placeholder="Δεύτερος αριθμός" required><br>
         <button type="submit">Υπολογισμός</button>
